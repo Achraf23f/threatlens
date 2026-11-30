@@ -1,0 +1,5 @@
+indicator,type,source,confidence,description
+malware.example.org,domain,training-feed,95,Reserved example domain used for parser testing
+203.0.113.77,ipv4,training-feed,85,Documentation IPv4 range used for testing
+https://malware.example.org/payload,url,training-feed,90,Exact sample URL for correlation testing
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,sha256,training-feed,99,Synthetic SHA-256 value for testing
