@@ -1,0 +1,4 @@
+Sample incident note for ThreatLens training (all indicators are documentation/test values).
+The workstation contacted https://malware.example.org/payload and resolved 203.0.113.77.
+A related artifact had SHA-256 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.
+The analyst also noted repeated requests to suspicious.example.net.
